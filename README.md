@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <img src="./tu-gif.gif" width="230" alt="Banner GIF" />
+  <img src="./rick-azul.gif" width="230" alt="Banner GIF" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=520&lines=Frontend+Developer;QA+Tester+%26+Project+Manager;Full-Stack+%26+An%C3%A1lisis+de+Datos" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=520&lines=Web+Developer;QA+Tester+%26+Project+Manager;+%26+An%C3%A1lisis+de+Datos" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -59,6 +59,8 @@ Desarrollador Frontend, QA Tester y estudiante de Ingeniería en Sistemas Comput
 **Backend & Bases de Datos**
 <p>
   <img src="https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8" alt="Python" />
+  <img src="https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8" alt="JAVA" />
+  <img src="https://img.shields.io/badge/Python-0F172A?style=for-the-badge&logo=python&logoColor=38BDF8" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/PHP-0F172A?style=for-the-badge&logo=php&logoColor=38BDF8" alt="PHP" />
   <img src="https://img.shields.io/badge/Dart-0F172A?style=for-the-badge&logo=dart&logoColor=38BDF8" alt="Dart" />
   <img src="https://img.shields.io/badge/PostgreSQL-0F172A?style=for-the-badge&logo=postgresql&logoColor=38BDF8" alt="PostgreSQL" />
@@ -71,7 +73,6 @@ Desarrollador Frontend, QA Tester y estudiante de Ingeniería en Sistemas Comput
   <img src="https://img.shields.io/badge/Git-0F172A?style=for-the-badge&logo=git&logoColor=38BDF8" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" />
   <img src="https://img.shields.io/badge/Docker-0F172A?style=for-the-badge&logo=docker&logoColor=38BDF8" alt="Docker" />
-  <img src="https://img.shields.io/badge/Postman-0F172A?style=for-the-badge&logo=postman&logoColor=38BDF8" alt="Postman" />
   <img src="https://img.shields.io/badge/Android_Studio-0F172A?style=for-the-badge&logo=androidstudio&logoColor=38BDF8" alt="Android Studio" />
   <img src="https://img.shields.io/badge/Figma-0F172A?style=for-the-badge&logo=figma&logoColor=38BDF8" alt="Figma" />
 </p>
@@ -113,6 +114,10 @@ Desarrollador Frontend, QA Tester y estudiante de Ingeniería en Sistemas Comput
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Mauwi05&background=0D1117&ring=38BDF8&fire=60A5FA&currStreakLabel=38BDF8&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&stroke=1E3A8A&border=1E3A8A" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="./rick-final.gif" width="230" alt="Banner GIF" />
 </p>
 
 <p align="center">
