@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:020617,50:0F2952,100:0284C7&height=175&section=header&text=MAURICIO%20MART%C3%8DNEZ&fontSize=44&fontColor=FFFFFF&animation=twinkling&fontAlignY=42&desc=Frontend%20Developer%20%7C%20QA%20Tester%20%7C%20Ing.%20en%20Sistemas&descAlignY=68&descSize=16&descColor=7DD3FC" width="100%" />
+  <img src="./banner-universo.svg" width="100%" alt="Mauricio Martínez — Banner Galáctico" />
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@
       </ul>
     </td>
     <td width="40%" align="center" valign="middle">
-      <img src="https://media.giphy.com/media/el6oGdZBFLYuqeACuz/giphy.gif" width="280" alt="Rick and Morty" />
+      <img src="./rick-azul.gif" width="280" alt="Rick & Morty" />
     </td>
   </tr>
 </table>
@@ -105,11 +105,6 @@
 ### 📊 Actividad en GitHub
 
 <p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Mauwi05&show_icons=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1&icon_color=38BDF8&border_color=1E3A8A&ring_color=38BDF8" alt="GitHub Stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mauwi05&layout=compact&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1&border_color=1E3A8A" alt="Top Languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=Mauwi05&background=0D1117&ring=38BDF8&fire=60A5FA&currStreakLabel=38BDF8&sideLabels=CBD5E1&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&stroke=1E3A8A&border=1E3A8A" alt="GitHub Streak" />
 </p>
 
@@ -122,7 +117,7 @@
 <table>
   <tr>
     <td width="30%" align="center" valign="middle">
-      <img src="https://media.giphy.com/media/ifYeiuFoT9xxIlyxwN/giphy.gif" width="160" alt="Rick Shrug" />
+      <img src="./rick-final.gif" width="170" alt="Rick Shrug" />
     </td>
     <td width="70%" valign="middle">
       <h4>💬 ¿Tienes un proyecto o vacante en mente?</h4>
@@ -130,7 +125,3 @@
     </td>
   </tr>
 </table>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0284C7,50:0F2952,100:020617&height=65&section=footer&text=Wubba%20Lubba%20Dub-Dub%20%F0%9F%9A%80&fontSize=17&fontColor=BAE6FD&animation=twinkling" width="100%" />
-</p>
