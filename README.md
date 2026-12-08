@@ -1,42 +1,66 @@
-# ¡Hola! Soy Mauricio Martínez 👋
+<img align="right" width="240" src="./rick-header.gif" alt="Rick & Morty" />
 
-### Ingeniero en Sistemas Computacionales | Full-Stack Developer | E-commerce Specialist
+# Mauricio Martínez
 
-Soy Ingeniero en Sistemas Computacionales del Instituto Tecnológico de Mérida. Mi perfil es único: combino la lógica estructurada y la arquitectura de software con una sólida experiencia en e-commerce, marketing digital y diseño. Me apasiona construir soluciones web que no solo tengan un código limpio y escalable, sino que también ofrezcan una experiencia de usuario excepcional y resuelvan problemas de negocio reales.
+**Frontend Developer · QA Tester · Ing. en Sistemas**  
+<sub>Mérida, MX · Explorando código, interfaces y dimensiones tech 🛸</sub>
+
+<br />
+
+<p>
+  <a href="[https://mauwi05.github.io/PortafolioWeb_Mauricio_Martinez/](https://mauwi05.github.io/PortafolioWeb_Mauricio_Martinez/)" target="_blank">
+    <img src="[https://img.shields.io/badge/Portafolio-0B1120?style=for-the-badge&logo=vercel&logoColor=38BDF8](https://img.shields.io/badge/Portafolio-0B1120?style=for-the-badge&logo=vercel&logoColor=38BDF8)" alt="Portafolio" />
+  </a>
+  <a href="[https://www.linkedin.com/in/mauricio-mart%C3%ADnez-rodr%C3%ADguez/](https://www.linkedin.com/in/mauricio-mart%C3%ADnez-rodr%C3%ADguez/)" target="_blank">
+    <img src="[https://img.shields.io/badge/LinkedIn-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8](https://img.shields.io/badge/LinkedIn-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8)" alt="LinkedIn" />
+  </a>
+  <a href="mailto:maubeckam05@gmail.com">
+    <img src="[https://img.shields.io/badge/Email-0B1120?style=for-the-badge&logo=gmail&logoColor=38BDF8](https://img.shields.io/badge/Email-0B1120?style=for-the-badge&logo=gmail&logoColor=38BDF8)" alt="Email" />
+  </a>
+</p>
+
+<br clear="right" />
+
+```ts
+const mau = {
+  role: ["Frontend Developer", "QA Tester", "Data & PM"],
+  focus: "Interfaces limpias, APIs estables y productos que la gente disfrute usar",
+  buildingNow: ["Ecosistema Raíces", "m_commerce (Flutter)", "Proyectos Web"],
+  interests: ["Espacio 🌌", "Rick & Morty 🧪", "Tecnología & Gadgets ⚡"],
+  status: "Abierto a nuevos retos dev / QA"
+};
+```
+
+### Proyectos destacados
+
+| Proyecto | Qué es | Stack principal |
+| :--- | :--- | :--- |
+| [**Ecosistema Raíces**](https://raices.techmaleon.com.mx) | Plataforma digital inclusiva (Frontend, QA & PM) | `React` · `Tailwind` · `APIs REST` |
+| [**m_commerce**](https://github.com/Mauwi05/m_commerce) | App marketplace multiplataforma con checkout y búsqueda visual | `Flutter` · `Firebase` · `Dart` |
+| [**Orbit Health**](https://github.com/Mauwi05?tab=repositories) | App web de monitoreo espacial creada para NASA Space Apps | `Web UI` · `Frontend` · `Space Tech` |
+| [**Portafolio Web**](https://mauwi05.github.io/PortafolioWeb_Mauricio_Martinez/) | Sitio personal interactivo y catálogo de proyectos | `HTML5` · `Tailwind` · `JavaScript` |
+
+### Stack & Herramientas
+
+<p>
+  <img src="[https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,figma,flutter,firebase&theme=dark](https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,figma,flutter,firebase&theme=dark)" alt="Frontend & Mobile" />
+  <br />
+  <img src="[https://skillicons.dev/icons?i=py,php,postgres,mysql,wordpress,git,github,docker,vscode&theme=dark](https://skillicons.dev/icons?i=py,php,postgres,mysql,wordpress,git,github,docker,vscode&theme=dark)" alt="Backend & Tools" />
+</p>
+
+### Actividad
+
+<p align="left">
+  <img height="150" src="[https://github-readme-stats.vercel.app/api?username=Mauwi05&show_icons=true&hide_title=true&bg_color=0D1117&text_color=CBD5E1&icon_color=38BDF8&border_color=1E3A8A&ring_color=38BDF8](https://github-readme-stats.vercel.app/api?username=Mauwi05&show_icons=true&hide_title=true&bg_color=0D1117&text_color=CBD5E1&icon_color=38BDF8&border_color=1E3A8A&ring_color=38BDF8)" alt="Stats" />
+  <img height="150" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Mauwi05&layout=compact&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1&border_color=1E3A8A](https://github-readme-stats.vercel.app/api/top-langs/?username=Mauwi05&layout=compact&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1&border_color=1E3A8A)" alt="Top Languages" />
+</p>
 
 ---
 
-### 🚀 ¿Qué estoy haciendo ahora?
+<img align="right" width="135" src="./rick-footer.gif" alt="Rick Shrug" />
 
-- **Desarrollando:** Un sistema web de inventario full-stack para la gestión de activos de hardware (utilizando **React, Node.js y PostgreSQL**).
-- **Construyendo:** Mi portafolio profesional interactivo desde cero con tecnologías web modernas.
-- **Trabajando en:** Optimización técnica de plataformas de e-commerce y arquitecturas de conversión.
-- **Explorando:** Integración de herramientas de Inteligencia Artificial en flujos de desarrollo y frameworks como Tailwind CSS y Vite.
+**¿Tienes un proyecto o vacante en mente?**  
+Siempre abierto a colaborar en desarrollo web, pruebas QA o nuevas ideas tech.  
+<sub><i>"Si compila a la primera, sospecha."</i></sub>
 
----
-
-### 💻 Stack Tecnológico
-
-**Front-End:**
-<br>
-![Front-End Skills](https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,figma)
-
-**Back-End & Bases de Datos:**
-<br>
-![Back-End Skills](https://skillicons.dev/icons?i=nodejs,py,php,postgres,mysql)
-
-**Herramientas & E-commerce:**
-<br>
-![Tools Skills](https://skillicons.dev/icons?i=git,github,wordpress)
-<br><br>
-![Shopify](https://img.shields.io/badge/Shopify-%237AB55C.svg?style=for-the-badge&logo=shopify&logoColor=white)
-
----
-
-### 📫 ¿Cómo contactarme?
-
-- **Número** 9993386267
-- **Email:** maubeckam05@gmail.com
-- **Instagram** @mauricio_mjmr
-
-💬 *Dato curioso: Puedo diseñar una arquitectura de red compleja por la mañana y optimizar un funnel de ventas con diseño UI/UX por la tarde.*
+<br clear="right" />
