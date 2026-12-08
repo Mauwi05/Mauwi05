@@ -26,7 +26,6 @@ const mau = {
   role: ["Frontend Developer", "QA Tester", "Data & PM"],
   focus: "Interfaces limpias, APIs estables y productos que la gente disfrute usar",
   buildingNow: ["Ecosistema Raíces", "m_commerce (Flutter)", "Proyectos Web"],
-  interests: ["Espacio 🌌", "Rick & Morty 🧪", "Tecnología & Gadgets ⚡"],
   status: "Abierto a nuevos retos dev / QA"
 };
 ```
@@ -60,7 +59,6 @@ const mau = {
 <img align="right" width="135" src="./rick-footer.gif" alt="Rick Shrug" />
 
 **¿Tienes un proyecto o vacante en mente?**  
-Siempre abierto a colaborar en desarrollo web, pruebas QA o nuevas ideas tech.  
-<sub><i>"Si compila a la primera, sospecha."</i></sub>
+Siempre abierto a colaborar o a nuevas ideas tech.
 
 <br clear="right" />
